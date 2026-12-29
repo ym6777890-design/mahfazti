@@ -16,6 +16,7 @@ import {
   CloudOff,
   Languages,
 } from 'lucide-react';
+import { BrandLogo } from './BrandLogo';
 import { useApp } from '../store';
 import type { TabId } from '../types';
 
@@ -59,9 +60,7 @@ export const AppShell: React.FC<AppShellProps> = ({ children }) => {
       {/* Desktop Sidebar */}
       <aside className="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 lg:sticky lg:top-0 lg:h-dvh bg-white dark:bg-slate-900 border-e border-slate-200/80 dark:border-slate-800 px-4 py-5">
         <div className="flex items-center gap-3 px-2 mb-7">
-          <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center shadow-md shadow-emerald-600/20 shrink-0">
-            <WalletIcon className="w-5 h-5 text-white" />
-          </div>
+          <BrandLogo className="w-10 h-10 rounded-2xl shadow-md shadow-emerald-900/20 shrink-0" />
           <div className="min-w-0">
             <div className="font-bold text-lg text-slate-900 dark:text-white leading-tight">
               {t.appName}
@@ -172,9 +171,7 @@ export const AppShell: React.FC<AppShellProps> = ({ children }) => {
         {/* Mobile Top Bar */}
         <header className="lg:hidden sticky top-0 z-30 safe-top bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800 px-4 py-2.5 flex items-center justify-between gap-2">
           <div className="flex items-center gap-2.5 min-w-0">
-            <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center shrink-0">
-              <WalletIcon className="w-4 h-4 text-white" />
-            </div>
+            <BrandLogo className="w-9 h-9 rounded-xl shrink-0" />
             <div className="min-w-0">
               <div className="font-bold text-base text-slate-900 dark:text-white leading-none">
                 {t.appName}

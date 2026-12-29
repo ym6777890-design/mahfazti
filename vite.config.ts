@@ -12,8 +12,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png'],
       manifest: {
-        name: 'محفظتي — متابعة الفلوس والديون',
-        short_name: 'محفظتي',
+        name: 'فلوسك — متابعة الفلوس والديون',
+        short_name: 'فلوسك',
         description: 'تطبيق شخصي لمتابعة المحافظ، الدخل والمصاريف، الديون والسلف، مع ملاحظات وتقارير وبدون إنترنت.',
         theme_color: '#0f172a',
         background_color: '#0b1120',

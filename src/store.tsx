@@ -271,7 +271,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     if (metaTheme) {
       metaTheme.setAttribute('content', data.settings.theme === 'dark' ? '#070d19' : '#f4f6f9');
     }
-    document.title = lang === 'ar' ? 'محفظتي — متابعة الفلوس والديون' : 'Mahfazti — Money & Debts Tracker';
+    document.title = lang === 'ar' ? 'فلوسك — متابعة الفلوس والديون' : 'Feloosak — Money & Debts Tracker';
   }, [lang, data.settings.theme]);
 
   // PWA install prompt listener

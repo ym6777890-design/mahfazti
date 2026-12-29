@@ -275,7 +275,7 @@ export interface Translations {
 
 export const TRANSLATIONS: Record<Language, Translations> = {
   ar: {
-    appName: 'محفظتي',
+    appName: 'فلوسك',
     appTagline: 'متابعة الفلوس والديون والملاحظات',
     currency: 'ج.م',
     nav: {
@@ -479,7 +479,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       light: 'نهاري',
       dark: 'ليلي',
       pwaSection: 'تثبيت التطبيق على الجهاز',
-      pwaTitle: 'تثبيت «محفظتي» كتطبيق (PWA)',
+      pwaTitle: 'تثبيت «فلوسك» كتطبيق (PWA)',
       pwaDesc: 'ينزل على شاشة الموبايل أو الكمبيوتر من المتصفح ويشتغل حتى من غير إنترنت.',
       installBtn: 'تثبيت التطبيق الآن',
       installedBadge: 'مثبّت بالفعل',
@@ -532,7 +532,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       resetSuccess: 'تم مسح جميع البيانات',
     },
     lock: {
-      title: 'محفظتي مقفولة',
+      title: 'فلوسك مقفول',
       subtitle: 'أدخل الرقم السري المكون من 4 أرقام للمتابعة',
       wrongPin: 'رقم سري خاطئ، حاول مرة أخرى',
       forgotHint: 'هذا قفل خصوصية محلي على جهازك فقط.',
@@ -547,7 +547,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
     },
   },
   en: {
-    appName: 'Mahfazti',
+    appName: 'Feloosak',
     appTagline: 'Personal money, debts & notes tracker',
     currency: 'EGP',
     nav: {
@@ -751,7 +751,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       light: 'Light',
       dark: 'Dark',
       pwaSection: 'Install App',
-      pwaTitle: 'Install Mahfazti (PWA)',
+      pwaTitle: 'Install Feloosak (PWA)',
       pwaDesc: 'Add it to your phone or desktop directly from the browser with offline support.',
       installBtn: 'Install App Now',
       installedBadge: 'Installed',
@@ -804,7 +804,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       resetSuccess: 'All data has been reset',
     },
     lock: {
-      title: 'Mahfazti is Locked',
+      title: 'Feloosak is Locked',
       subtitle: 'Enter your 4-digit PIN to continue',
       wrongPin: 'Incorrect PIN, please try again',
       forgotHint: 'This is a local privacy lock stored only on your device.',

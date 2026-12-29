@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useState } from 'react';
-import { Lock, Delete, Wallet as WalletIcon } from 'lucide-react';
+import { Lock, Delete } from 'lucide-react';
+import { BrandLogo } from './BrandLogo';
 import { useApp } from '../store';
 
 export const PinLockScreen: React.FC = () => {
@@ -58,9 +59,7 @@ export const PinLockScreen: React.FC = () => {
   return (
     <div className="min-h-dvh flex items-center justify-center p-6 bg-gradient-to-br from-slate-950 via-slate-900 to-emerald-950 text-white">
       <div className="w-full max-w-xs flex flex-col items-center text-center">
-        <div className="w-16 h-16 rounded-3xl bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center shadow-lg shadow-emerald-900/50 mb-5">
-          <WalletIcon className="w-8 h-8 text-white" />
-        </div>
+        <BrandLogo className="w-16 h-16 rounded-3xl shadow-lg shadow-emerald-950/60 mb-5" />
         <h1 className="text-2xl font-bold tracking-tight flex items-center gap-2">
           <Lock className="w-5 h-5 text-emerald-400" />
           {t.lock.title}
